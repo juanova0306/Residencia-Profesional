@@ -1,0 +1,431 @@
+.alumno-page-body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #2d3748;
+}
+
+.alumno-page-body .alumno-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #ffffff;
+    transition: margin 0.3s ease;
+    padding-left: 345px;
+}
+
+.alumno-page-body .alumno-panel {
+    border: none;
+    border-radius: 12px;
+    padding: 2rem;
+    width: 90%;
+    max-width: 900px;
+    margin: 2rem auto;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(0, 46, 109, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.alumno-page-body .alumno-panel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0, 46, 109, 0.15);
+}
+
+/* Logo y encabezado */
+.alumno-page-body .alumno-logo-container {
+    text-align: center;
+    margin-bottom: 0.1rem;
+}
+
+.alumno-page-body .alumno-logo {
+    height: 160px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.alumno-page-body .alumno-logo:hover {
+    transform: scale(1.03);
+}
+
+.alumno-page-body .alumno-panel-title {
+    text-align: center;
+    color: #002e6d;
+    margin: 0 0 1.5rem 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.alumno-page-body .alumno-panel-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 3px;
+    background: linear-gradient(90deg, #002e6d, #4a90e2);
+    border-radius: 3px;
+}
+
+/* Formulario */
+.alumno-page-body .alumno-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.alumno-page-body .alumno-form-group {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.alumno-page-body .alumno-form-label {
+    font-weight: 600;
+    color: #4a5568;
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.alumno-page-body .alumno-form-select,
+.alumno-page-body .alumno-form-input {
+    width: 80%;
+    padding: 0.8rem 0.8rem 0.8rem 2.5rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    font-size: 1rem;
+    color: #2d3748;
+    transition: all 0.3s ease;
+    background-color: #f8fafc;
+}
+
+.alumno-page-body .alumno-form-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23002e6d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+}
+
+.alumno-page-body .alumno-form-select:focus,
+.alumno-page-body .alumno-form-input:focus {
+    border-color: #002e6d;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 46, 109, 0.1);
+    background-color: #fff;
+}
+
+.alumno-page-body .alumno-form-select:hover,
+.alumno-page-body .alumno-form-input:hover {
+    border-color: #cbd5e0;
+}
+
+.alumno-page-body .alumno-form-input::placeholder {
+    color: #a0aec0;
+    font-style: italic;
+    font-size: 0.9rem;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.alumno-page-body .alumno-form-input:focus::placeholder {
+    opacity: 0.5;
+}
+
+/* Estilos para los iconos */
+.alumno-page-body .alumno-input-with-icon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+
+.alumno-page-body .alumno-input-icon {
+    color: #002e6d;
+    font-size: 1rem;
+}
+
+.alumno-page-body .alumno-btn-icon {
+    font-size: 1.1rem;
+}
+
+/* Botones */
+.alumno-page-body .alumno-buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    grid-column: 1 / -1;
+}
+
+.alumno-page-body .alumno-submit-btn {
+    padding: 0.9rem 1.5rem;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(135deg, #002e6d, #06539f);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    width: 100%;
+    max-width: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 46, 109, 0.1);
+}
+
+.alumno-page-body .alumno-submit-btn:hover {
+    background: linear-gradient(135deg, #004080, #002e6d);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 46, 109, 0.15);
+}
+
+.alumno-page-body .alumno-submit-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 46, 109, 0.1);
+}
+
+.alumno-page-body .alumno-cancel-btn {
+    padding: 0.9rem 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #eacbcb;
+    background: linear-gradient(135deg, rgba(239, 4, 12, 0.62), #ef363b);
+    color: #f8d9d9;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    width: 100%;
+    max-width: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.alumno-page-body .alumno-cancel-btn:hover {
+    background: linear-gradient(135deg, #fef2f2, #fee2e2);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    border-color: #5a30c5;
+    color: #c53030;
+}
+
+.alumno-page-body .alumno-cancel-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Notificaciones mejoradas */
+.alumno-notification {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    padding: 16px 24px 16px 20px;
+    border-radius: 8px;
+    color: white;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    animation: alumno-notification-slideIn 0.3s ease-out;
+    max-width: 350px;
+    backdrop-filter: blur(4px);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.alumno-notification--success {
+    background-color: rgba(56, 161, 105, 0.95);
+    border-left: 4px solid #2f855a;
+}
+
+.alumno-notification--error {
+    background-color: rgba(229, 62, 62, 0.95);
+    border-left: 4px solid #c53030;
+}
+
+.alumno-notification--info {
+    background-color: rgba(41, 128, 185, 0.95);
+    border-left: 4px solid #2c3e50;
+}
+
+.alumno-notification__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.alumno-notification__icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    font-size: 1.2rem;
+}
+
+.alumno-notification--success .alumno-notification__icon {
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 11.08V12a10 10 0 1 1-5.93-9.14'%3E%3C/path%3E%3Cpolyline points='22 4 12 14.01 9 11.01'%3E%3C/polyline%3E%3C/svg%3E");
+    width: 20px;
+    height: 20px;
+}
+
+.alumno-notification--error .alumno-notification__icon {
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='12' y1='8' x2='12' y2='12'%3E%3C/line%3E%3Cline x1='12' y1='16' x2='12.01' y2='16'%3E%3C/line%3E%3C/svg%3E");
+    width: 20px;
+    height: 20px;
+}
+
+.alumno-notification--info .alumno-notification__icon {
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='12' y1='16' x2='12' y2='12'%3E%3C/line%3E%3Cline x1='12' y1='8' x2='12.01' y2='8'%3E%3C/line%3E%3C/svg%3E");
+    width: 20px;
+    height: 20px;
+}
+
+.alumno-notification__title {
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.alumno-notification__message {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.alumno-notification__close {
+    margin-left: 8px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: all 0.2s ease;
+    background: none;
+    border: none;
+    color: inherit;
+    padding: 0;
+    font-size: 1.1rem;
+    line-height: 1;
+    align-self: flex-start;
+}
+
+.alumno-notification__close:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* Animaciones */
+@keyframes alumno-notification-slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.alumno-notification-slideOut {
+    animation: alumno-notification-slideOut 0.3s ease-in forwards;
+}
+
+@keyframes alumno-notification-slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+/* Responsive para notificaciones */
+@media (max-width: 480px) {
+    .alumno-notification {
+        width: calc(100% - 40px);
+        right: 20px;
+        left: 20px;
+        max-width: none;
+    }
+}
+/* Loading state */
+.alumno-page-body .alumno-loading-select {
+    height: 50px;
+    border-radius: 8px;
+    background: linear-gradient(to right, #f6f7f8 8%, #f0f0f0 18%, #f6f7f8 33%);
+    background-size: 800px 104px;
+    animation: alumno-shimmer 1.5s infinite linear;
+}
+
+@keyframes alumno-shimmer {
+    0% {
+        background-position: -468px 0;
+    }
+    100% {
+        background-position: 468px 0;
+    }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .alumno-page-body .alumno-container {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .alumno-page-body .alumno-form {
+        grid-template-columns: 1fr;
+    }
+
+    .alumno-page-body .alumno-panel {
+        padding: 1.5rem;
+        width: 95%;
+    }
+
+    .alumno-page-body .alumno-panel-title {
+        font-size: 1.6rem;
+    }
+
+    .alumno-page-body .alumno-buttons-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .alumno-page-body .alumno-submit-btn,
+    .alumno-page-body .alumno-cancel-btn {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .alumno-page-body .alumno-panel {
+        padding: 1.5rem 1rem;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .alumno-page-body .alumno-panel-title {
+        font-size: 1.4rem;
+    }
+
+    .alumno-page-body .alumno-form-input,
+    .alumno-page-body .alumno-form-select {
+        padding: 0.8rem 0.8rem 0.8rem 2.3rem;
+    }
+
+    .alumno-page-body .alumno-custom-alert {
+        width: calc(100% - 40px);
+        right: 20px;
+        left: 20px;
+        max-width: none;
+    }
+}

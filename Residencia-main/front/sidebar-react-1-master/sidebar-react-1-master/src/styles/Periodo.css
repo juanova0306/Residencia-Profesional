@@ -1,0 +1,388 @@
+.periodo-page-body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', Arial, sans-serif;
+    background-color: #ffffff;
+
+}
+
+.periodo-page-body .periodo-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 70%;
+    background-color: #ffffff;
+    transition: margin 0.3s ease;
+    padding-left: 500px;
+}
+
+.periodo-page-body .periodo-panel {
+    border: none;
+    border-radius: 12px;
+    padding: 2rem;
+    width: 90%;
+    max-width: 900px;
+    margin: 2rem auto;
+    background-color: #ffffff;
+    box-shadow: 0 8px 24px rgba(0, 46, 109, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.periodo-page-body .periodo-panel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0, 46, 109, 0.15);
+}
+
+/* Logo y encabezado */
+.periodo-page-body .periodo-logo-container {
+    text-align: center;
+    margin-bottom: 0.1rem;
+}
+
+.periodo-page-body .periodo-logo {
+    height: 160px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.periodo-page-body .periodo-logo:hover {
+    transform: scale(1.03);
+}
+
+.periodo-page-body .periodo-panel-title {
+    text-align: center;
+    color: #002e6d;
+    margin: 0 0 1.5rem 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.periodo-page-body .periodo-panel-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 3px;
+    background: linear-gradient(90deg, #002e6d, #4a90e2);
+    border-radius: 3px;
+}
+
+/* Formulario */
+.periodo-page-body .periodo-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.periodo-page-body .periodo-form-group {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.periodo-page-body .periodo-form-label {
+    font-weight: 600;
+    color: #4a5568;
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    padding-left: 150px;
+}
+
+.periodo-page-body .periodo-form-select {
+    width: 70%;
+    padding: 0.8rem 0.8rem 0.8rem 2.5rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    font-size: 1rem;
+    color: #0f151e;
+    transition: all 0.3s ease;
+    background-color: #f8fafc;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23002e6d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+}
+
+.periodo-page-body .periodo-form-select:focus {
+    border-color: #002e6d;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 46, 109, 0.1);
+    background-color: #fff;
+}
+
+.periodo-page-body .periodo-form-select:hover {
+    border-color: #cbd5e0;
+}
+
+/* Estilos para los iconos */
+.periodo-page-body .periodo-input-with-icon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+
+.periodo-page-body .periodo-input-icon {
+    color: #002e6d;
+    font-size: 1rem;
+}
+
+.periodo-page-body .periodo-btn-icon {
+    font-size: 1.1rem;
+}
+
+/* Botones */
+.periodo-page-body .periodo-buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    grid-column: 1 / -1;
+}
+
+.periodo-page-body .periodo-submit-btn {
+    padding: 0.9rem 1.5rem;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(135deg, #002e6d, #06539f);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    width: 100%;
+    max-width: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 46, 109, 0.1);
+}
+
+.periodo-page-body .periodo-submit-btn:hover {
+    background: linear-gradient(135deg, #004080, #002e6d);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 46, 109, 0.15);
+}
+
+.periodo-page-body .periodo-submit-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 46, 109, 0.1);
+}
+
+/* Botón de Regresar */
+.periodo-page-body .periodo-back-btn {
+    padding: 0.9rem 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    background: linear-gradient(135deg, #eefaf8, #e3d6e4);
+    color: #4a5568;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    width: 100%;
+    max-width: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.periodo-page-body .periodo-back-btn:hover {
+    background: linear-gradient(135deg, #edf2f7, #e2e8f0);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    border-color: #cbd5e0;
+    color: #2d3748;
+}
+
+.periodo-page-body .periodo-back-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Notificaciones */
+.periodo-notification {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    padding: 16px 24px 16px 20px;
+    border-radius: 8px;
+    color: white;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    animation: periodo-notification-slideIn 0.3s ease-out;
+    max-width: 350px;
+    backdrop-filter: blur(4px);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.periodo-notification--success {
+    background-color: rgba(56, 161, 105, 0.95);
+    border-left: 4px solid #2f855a;
+}
+
+.periodo-notification--error {
+    background-color: rgba(229, 62, 62, 0.95);
+    border-left: 4px solid #c53030;
+}
+
+.periodo-notification--info {
+    background-color: rgba(41, 128, 185, 0.95);
+    border-left: 4px solid #2c3e50;
+}
+
+.periodo-notification__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.periodo-notification__icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    font-size: 1.2rem;
+}
+
+.periodo-notification--success .periodo-notification__icon {
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 11.08V12a10 10 0 1 1-5.93-9.14'%3E%3C/path%3E%3Cpolyline points='22 4 12 14.01 9 11.01'%3E%3C/polyline%3E%3C/svg%3E");
+    width: 20px;
+    height: 20px;
+}
+
+.periodo-notification--error .periodo-notification__icon {
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='12' y1='8' x2='12' y2='12'%3E%3C/line%3E%3Cline x1='12' y1='16' x2='12.01' y2='16'%3E%3C/line%3E%3C/svg%3E");
+    width: 20px;
+    height: 20px;
+}
+
+.periodo-notification--info .periodo-notification__icon {
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='12' y1='16' x2='12' y2='12'%3E%3C/line%3E%3Cline x1='12' y1='8' x2='12.01' y2='8'%3E%3C/line%3E%3C/svg%3E");
+    width: 20px;
+    height: 20px;
+}
+
+.periodo-notification__title {
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.periodo-notification__message {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.periodo-notification__close {
+    margin-left: 8px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: all 0.2s ease;
+    background: none;
+    border: none;
+    color: inherit;
+    padding: 0;
+    font-size: 1.1rem;
+    line-height: 1;
+    align-self: flex-start;
+}
+
+.periodo-notification__close:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* Animaciones */
+@keyframes periodo-notification-slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.periodo-notification-slideOut {
+    animation: periodo-notification-slideOut 0.3s ease-in forwards;
+}
+
+@keyframes periodo-notification-slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .periodo-page-body .periodo-container {
+        padding-left: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .periodo-form {
+        grid-template-columns: 1fr;
+    }
+
+    .periodo-panel {
+        padding: 1.5rem;
+        width: 90%;
+        margin-left: 120px;
+        margin-top: 100px;
+    }
+
+    .periodo-page-body .periodo-panel-title {
+        font-size: 1.6rem;
+    }
+
+    .periodo-page-body .periodo-buttons-container {
+        align-items: center;
+    }
+
+    .periodo-page-body .periodo-submit-btn,
+    .periodo-page-body .periodo-back-btn {
+        max-width: 40%;
+    }
+}
+
+@media (max-width: 480px) {
+    .periodo-page-body .periodo-panel {
+        padding: 1.5rem 1rem;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .periodo-page-body .periodo-panel-title {
+        font-size: 1.4rem;
+    }
+
+    .periodo-page-body .periodo-form-select {
+        padding: 0.8rem 0.8rem 0.8rem 2.3rem;
+    }
+
+    .periodo-page-body .periodo-notification {
+        width: calc(100% - 40px);
+        right: 20px;
+        left: 20px;
+        max-width: none;
+    }
+}

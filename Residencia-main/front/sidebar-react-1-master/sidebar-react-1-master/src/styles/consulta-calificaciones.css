@@ -1,0 +1,246 @@
+/* --- Boleta principal --- */
+.boleta-page-body {
+    margin-left: 45rem;
+    padding: 0;
+    font-family: 'Lato', Arial, sans-serif;
+    color: #2d3748;
+    display: flex;
+    justify-content: flex-start;
+}
+
+/* Contenedor */
+.boleta-container {
+    background-color: transparent;
+    padding: 20px;
+    border-radius: 0;
+    box-shadow: none;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+/* Panel principal */
+.boleta-panel {
+    border: none;
+    border-radius: 12px;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(0, 46, 109, 0.1);
+    padding: 2rem;
+    margin: 0 auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.boleta-panel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0, 46, 109, 0.15);
+}
+
+/* Título */
+.boleta-panel-title {
+    text-align: center;
+    color: #002e6d;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.boleta-panel-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px;
+    height: 3px;
+    background: linear-gradient(90deg, #002e6d, #4a90e2);
+    border-radius: 3px;
+}
+
+/* Información del Alumno */
+.boleta-student-info {
+    background-color: #f8fafc;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid #002e6d;
+}
+
+.boleta-info-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.boleta-info-label {
+    font-weight: 700;
+    color: #2d3748;
+}
+
+/* Tabla de Materias y Notas */
+.boleta-table-container {
+    border-radius: 8px;
+    overflow-x: auto;
+    box-shadow: 0 4px 12px rgba(0, 46, 109, 0.1);
+    margin-top: 2rem;
+}
+
+.boleta-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+}
+
+.boleta-table-header {
+    background-color: #002e6d;
+}
+
+.boleta-table-header-cell {
+    color: #ffffff;
+    font-weight: 700;
+    padding: 0.75rem;
+    text-align: center;
+}
+
+.boleta-table-row:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.boleta-table-row:hover {
+    background-color: #edf2f7;
+}
+
+.boleta-table-cell {
+    padding: 0.75rem;
+    text-align: center;
+}
+
+/* Botón de descargar */
+.boleta-download-button {
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #002e6d;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+.boleta-download-button:hover {
+    background-color: #004080;
+}
+
+/* --- Input de búsqueda de número de control --- */
+.calificaciones-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid #cbd5e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    font-family: 'Lato', Arial, sans-serif;
+    color: #2d3748;
+    margin-bottom: 1rem;
+}
+
+.calificaciones-input:focus {
+    border-color: #002e6d;
+    box-shadow: 0 0 0 3px rgba(0, 46, 109, 0.2);
+}
+
+/* --- Botón de buscar --- */
+.search-button {
+    width: 100%;
+    padding: 0.75rem 1.5rem;
+    background-color: #002e6d;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+    background-color: #004080;
+}
+
+/* Estados */
+.boleta-loading,
+.boleta-error {
+    text-align: center;
+    padding: 1rem;
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+.boleta-loading {
+    color: #4a5568;
+}
+
+.boleta-error {
+    color: #e53e3e;
+    background-color: #fff5f5;
+    border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .boleta-page-body {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .boleta-container {
+        padding: 2rem;
+        max-width: 95%;
+    }
+}
+
+@media (max-width: 768px) {
+    .boleta-info-row {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .boleta-table {
+        min-width: 100%;
+    }
+
+    .boleta-download-button {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .boleta-panel {
+        padding: 1.5rem 1rem;
+        margin: 0 0.5rem;
+    }
+
+    .boleta-panel-title {
+        font-size: 1.4rem;
+    }
+
+    .boleta-container {
+        padding: 1rem;
+    }
+
+    .boleta-table-container {
+        overflow-x: auto;
+    }
+
+    .boleta-download-button {
+        padding: 0.75rem 1rem;
+        font-size: 0.85rem;
+    }
+}

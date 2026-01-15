@@ -1,0 +1,202 @@
+/* Estilos generales del listado de docentes */
+.docente-listado-page-body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #ffffff;
+    margin-left: 460px;
+}
+
+.docente-listado-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.docente-listado-panel {
+    padding: 20px;
+}
+
+.docente-listado-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.docente-listado-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.docente-listado-back-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.docente-listado-back-btn .docente-listado-btn-icon {
+    margin-right: 8px;
+}
+
+.docente-listado-back-btn:hover {
+    background-color: #0056b3;
+}
+
+.docente-listado-filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.docente-listado-filter-group {
+    display: flex;
+    align-items: center;
+}
+
+.docente-listado-input-with-icon {
+    position: relative;
+}
+
+.docente-listado-filter-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+.docente-listado-filter-input {
+    padding-left: 30px;
+    padding-right: 10px;
+    height: 40px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 250px;
+}
+
+.docente-listado-filter-select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 250px;
+}
+
+.docente-listado-filter-input:disabled,
+.docente-listado-filter-select:disabled {
+    background-color: #e0e0e0;
+    cursor: not-allowed;
+}
+
+.docente-listado-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.docente-listado-loading-spinner {
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #007bff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 2s linear infinite;
+}
+
+.docente-listado-loading p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #888;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.docente-listado-error {
+    text-align: center;
+    padding: 20px;
+    background-color: #f8d7da;
+    color: #721c24;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.docente-listado-table-container {
+    margin-top: 20px;
+}
+
+.docente-listado-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.docente-listado-table th,
+.docente-listado-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.docente-listado-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    color: #333;
+}
+
+.docente-listado-table td {
+    background-color: #fff;
+}
+
+.docente-listado-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.docente-listado-edit-btn,
+.docente-listado-delete-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.docente-listado-edit-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.docente-listado-edit-btn:hover {
+    background-color: #218838;
+}
+
+.docente-listado-delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.docente-listado-delete-btn:hover {
+    background-color: #c82333;
+}
+
+.docente-listado-empty {
+    text-align: center;
+    color: #888;
+    font-size: 18px;
+    padding: 20px;
+}

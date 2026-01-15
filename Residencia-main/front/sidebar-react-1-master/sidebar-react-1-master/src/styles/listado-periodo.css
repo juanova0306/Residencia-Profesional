@@ -1,0 +1,284 @@
+/* Periodos Page Specific Styles - Scoped to .periodos-page-body */
+.periodos-page-body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', Arial, sans-serif;
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+.periodos-container-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.periodos-main-container {
+    max-width: 1200px;
+    padding: 0 1.5rem;
+    margin-left: 510px;
+    margin-top: 50px;
+}
+
+.periodos-main-title {
+    color: #002e6d;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.periodos-filter-container {
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.periodos-filter-label {
+    font-weight: 600;
+    color: #333;
+    white-space: nowrap;
+}
+
+.periodos-filter-select {
+    padding: 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #d3d3d3;
+    font-size: 1rem;
+    color: #555;
+    min-width: 250px;
+    flex-grow: 1;
+}
+
+.periodos-filter-select:focus {
+    border-color: #002e6d;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 46, 109, 0.2);
+}
+
+.periodos-table-container {
+    width: 100%;
+    overflow-x: auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.periodos-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+.periodos-data-table th {
+    background-color: #002e6d;
+    color: white;
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+}
+
+.periodos-data-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.periodos-table-row:hover {
+    background-color: #f9f9f9;
+}
+
+.periodos-status {
+    display: inline-block;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.periodos-status.active {
+    background-color: #e6f7e6;
+    color: #28a745;
+}
+
+.periodos-status.inactive {
+    background-color: #fde8e8;
+    color: #dc3545;
+}
+
+.periodos-action-button {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+}
+
+.periodos-action-button.deactivate {
+    background-color: #dc3545;
+    color: white;
+}
+
+.periodos-action-button.deactivate:hover {
+    background-color: #c82333;
+}
+
+.periodos-action-button.disabled {
+    background-color: #6c757d;
+    color: white;
+    cursor: not-allowed;
+}
+
+.periodos-loading,
+.periodos-error {
+    text-align: center;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.periodos-error {
+    color: #dc3545;
+    font-weight: 500;
+}
+
+/* Alert styles */
+.periodos-alert {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 1rem 1.5rem;
+    border-radius: 6px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    animation: periodos-alert-slideIn 0.3s ease-out;
+}
+
+.periodos-alert.success {
+    background-color: #28a745;
+}
+
+.periodos-alert.error {
+    background-color: #dc3545;
+}
+
+.periodos-alert-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-left: 1rem;
+    padding: 0 0.5rem;
+}
+
+/* Confirmation dialog styles */
+.periodos-confirm-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.periodos-confirm-dialog {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.periodos-confirm-dialog p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.periodos-confirm-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.periodos-confirm-button {
+    padding: 0.6rem 1.2rem;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.periodos-cancel-button {
+    padding: 0.6rem 1.2rem;
+    background-color: #f8f9fa;
+    color: #212529;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* Animations */
+@keyframes periodos-alert-slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .periodos-filter-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .periodos-filter-select {
+        width: 100%;
+    }
+
+    .periodos-data-table th,
+    .periodos-data-table td {
+        padding: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .periodos-main-container {
+        padding: 0 1rem;
+    }
+
+    .periodos-main-title {
+        font-size: 1.5rem;
+    }
+
+    .periodos-confirm-buttons {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .periodos-confirm-button,
+    .periodos-cancel-button {
+        width: 100%;
+    }
+}

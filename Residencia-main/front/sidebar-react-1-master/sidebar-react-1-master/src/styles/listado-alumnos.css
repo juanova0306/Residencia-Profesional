@@ -1,0 +1,736 @@
+.alumno-listado-page-body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #2d3748;
+}
+
+.alumno-listado-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 90%;
+    background-color: #ffffff;
+    transition: margin 0.3s ease;
+    padding-left: 298px;
+}
+
+.alumno-listado-panel {
+    border: none;
+    border-radius: 12px;
+    padding: 2rem;
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    background-color: #fff;
+    box-shadow: 0 8px 24px rgba(0, 46, 109, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.alumno-listado-panel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0, 46, 109, 0.15);
+}
+
+.alumno-listado-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.alumno-listado-title {
+    text-align: center;
+    color: #002e6d;
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 0.2rem;
+    padding-left: 20rem;
+}
+
+.alumno-listado-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 78%;
+    transform: translateX(-50%);
+    width: 260px;
+    height: 3px;
+    background: linear-gradient(90deg, #002e6d, #4a90e2);
+    border-radius: 3px;
+}
+
+.alumno-listado-back-btn {
+    padding: 0.7rem 1.2rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    background: linear-gradient(135deg, #f8fafc, #edf2f7);
+    color: #4a5568;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.alumno-listado-back-btn:hover {
+    background: linear-gradient(135deg, #edf2f7, #e2e8f0);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-color: #cbd5e0;
+    color: #2d3748;
+}
+
+.alumno-listado-btn-icon {
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.alumno-listado-filters {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.alumno-listado-filter-group {
+    flex: 1;
+    min-width: 250px;
+}
+
+.alumno-listado-input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.alumno-listado-filter-icon {
+    position: absolute;
+    left: 12px;
+    color: #002e6d;
+    font-size: 1rem;
+}
+
+.alumno-listado-filter-input {
+    width: 70%;
+    padding: 0.8rem 0.8rem 0.8rem 2.5rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    font-size: 1rem;
+    color: #2d3748;
+    transition: all 0.3s ease;
+    background-color: #f8fafc;
+}
+
+.alumno-listado-filter-input:focus {
+    border-color: #002e6d;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 46, 109, 0.1);
+    background-color: #fff;
+}
+
+.alumno-listado-filter-input:hover {
+    border-color: #cbd5e0;
+}
+
+.alumno-listado-filter-select {
+    width: 70%;
+    padding: 0.8rem 0.8rem 0.8rem 2.5rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    font-size: 1rem;
+    color: #2d3748;
+    transition: all 0.3s ease;
+    background-color: #f8fafc;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23002e6d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+}
+
+.alumno-listado-filter-select:focus {
+    border-color: #002e6d;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 46, 109, 0.1);
+    background-color: #fff;
+}
+
+.alumno-listado-filter-select:hover {
+    border-color: #cbd5e0;
+}
+
+.alumno-listado-table-container {
+    overflow-x: auto;
+}
+
+.alumno-listado-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+.alumno-listado-table th {
+    background-color: #002e6d;
+    color: white;
+    padding: 1rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.alumno-listado-table th .alumno-listado-btn-icon {
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.alumno-listado-table td {
+    padding: 0.8rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.alumno-listado-table tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.alumno-listado-table tr:hover {
+    background-color: #f1f5f9;
+}
+
+.alumno-listado-actions {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.alumno-listado-edit-btn {
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    border: none;
+    background-color: #4a90e2;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.alumno-listado-edit-btn:hover {
+    background-color: #3a7bc8;
+    transform: translateY(-1px);
+}
+
+.alumno-listado-delete-btn {
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    border: none;
+    background-color: #e74c3c;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.alumno-listado-delete-btn:hover {
+    background-color: #c0392b;
+    transform: translateY(-1px);
+}
+
+.alumno-listado-edit-row {
+    background-color: #f0f7ff;
+}
+
+.alumno-listado-edit-form {
+    padding: 1rem;
+}
+
+.alumno-listado-edit-form-group {
+    margin-bottom: 1rem;
+}
+
+.alumno-listado-edit-form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #4a5568;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.alumno-listado-edit-form-group input,
+.alumno-listado-edit-form-group select {
+    width: 100%;
+    padding: 0.7rem;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    font-size: 0.9rem;
+    background-color: #fff;
+}
+
+.alumno-listado-edit-form-group input:focus,
+.alumno-listado-edit-form-group select:focus {
+    outline: none;
+    border-color: #002e6d;
+    box-shadow: 0 0 0 3px rgba(0, 46, 109, 0.1);
+}
+
+.alumno-listado-edit-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.alumno-listado-save-btn {
+    padding: 0.7rem 1.2rem;
+    border-radius: 6px;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.alumno-listado-save-btn:hover {
+    background-color: #218838;
+    transform: translateY(-1px);
+}
+
+.alumno-listado-cancel-btn {
+    padding: 0.7rem 1.2rem;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    background-color: #fff;
+    color: #4a5568;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.9s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.alumno-listado-cancel-btn:hover {
+    background-color: #f8fafc;
+    transform: translateY(-1px);
+}
+
+.alumno-listado-empty {
+    text-align: center;
+    padding: 2rem;
+    color: #718096;
+    font-style: italic;
+}
+
+.alumno-listado-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    color: #4a5568;
+}
+
+.alumno-listado-loading-spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #002e6d;
+    border-radius: 50%;
+    animation: alumno-listado-spin 1s linear infinite;
+    margin-bottom: 1rem;
+}
+
+@keyframes alumno-listado-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Confirmation dialog styles */
+.alumno-listado-confirm-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    backdrop-filter: blur(2px);
+}
+
+.alumno-listado-confirm-dialog {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 46, 109, 0.2);
+    animation: alumno-listado-dialog-fadeIn 0.3s ease-out;
+}
+
+.alumno-listado-confirm-dialog p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    color: #2d3748;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+}
+
+.alumno-listado-confirm-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.alumno-listado-confirm-button {
+    padding: 0.7rem 1.5rem;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.alumno-listado-confirm-button:hover {
+    background-color: #c0392b;
+    transform: translateY(-1px);
+}
+
+.alumno-listado-cancel-button {
+    padding: 0.7rem 1.5rem;
+    background-color: #f8fafc;
+    color: #4a5568;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.alumno-listado-cancel-button:hover {
+    background-color: #edf2f7;
+    transform: translateY(-1px);
+    border-color: #cbd5e0;
+}
+
+@keyframes alumno-listado-dialog-fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Notificaciones */
+.alumno-listado-notification {
+    position: fixed;
+    top: 30px;
+    right: 30px;
+    padding: 16px 24px 16px 20px;
+    border-radius: 8px;
+    color: white;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    animation: alumno-listado-notification-slideIn 0.3s ease-out;
+    max-width: 350px;
+    backdrop-filter: blur(4px);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.alumno-listado-notification--success {
+    background-color: rgba(56, 161, 105, 0.95);
+    border-left: 4px solid #2f855a;
+}
+
+.alumno-listado-notification--error {
+    background-color: rgba(229, 62, 62, 0.95);
+    border-left: 4px solid #c53030;
+}
+
+.alumno-listado-notification--info {
+    background-color: rgba(41, 128, 185, 0.95);
+    border-left: 4px solid #2c3e50;
+}
+
+.alumno-listado-notification__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.alumno-listado-notification__icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    font-size: 1.2rem;
+}
+
+.alumno-listado-notification--success .alumno-listado-notification__icon {
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 11.08V12a10 10 0 1 1-5.93-9.14'%3E%3C/path%3E%3Cpolyline points='22 4 12 14.01 9 11.01'%3E%3C/polyline%3E%3C/svg%3E");
+    width: 20px;
+    height: 20px;
+}
+
+.alumno-listado-notification--error .alumno-listado-notification__icon {
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='12' y1='8' x2='12' y2='12'%3E%3C/line%3E%3Cline x1='12' y1='16' x2='12.01' y2='16'%3E%3C/line%3E%3C/svg%3E");
+    width: 20px;
+    height: 20px;
+}
+
+.alumno-listado-notification--info .alumno-listado-notification__icon {
+    content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'%3E%3C/circle%3E%3Cline x1='12' y1='16' x2='12' y2='12'%3E%3C/line%3E%3Cline x1='12' y1='8' x2='12.01' y2='8'%3E%3C/line%3E%3C/svg%3E");
+    width: 20px;
+    height: 20px;
+}
+
+.alumno-listado-notification__title {
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.alumno-listado-notification__message {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.alumno-listado-notification__close {
+    margin-left: 8px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: all 0.2s ease;
+    background: none;
+    border: none;
+    color: inherit;
+    padding: 0;
+    font-size: 1.1rem;
+    line-height: 1;
+    align-self: flex-start;
+}
+
+.alumno-listado-notification__close:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.alumno-listado-confirm-dialog p {
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.alumno-listado-confirm-icon {
+    font-size: 2.5rem;
+    color: #e74c3c;
+    margin-bottom: 0.5rem;
+}
+
+
+
+/* Animaciones */
+@keyframes alumno-listado-notification-slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.alumno-listado-notification-slideOut {
+    animation: alumno-listado-notification-slideOut 0.3s ease-in forwards;
+}
+
+@keyframes alumno-listado-notification-slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+/* Estilos de paginación */
+.alumno-listado-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: #f8fafc;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.alumno-listado-pagination-info {
+    font-size: 0.9rem;
+    color: #4a5568;
+}
+
+.alumno-listado-pagination-controls {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.alumno-listado-pagination-btn {
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    background-color: #fff;
+    color: #4a5568;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+}
+
+.alumno-listado-pagination-btn:hover:not(:disabled) {
+    background-color: #edf2f7;
+    border-color: #cbd5e0;
+    color: #2d3748;
+}
+
+.alumno-listado-pagination-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.alumno-listado-pagination-btn.active {
+    background-color: #002e6d;
+    border-color: #002e6d;
+    color: white;
+}
+
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .alumno-listado-container {
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .alumno-listado-panel {
+        padding: 1.5rem;
+        width: 95%;
+    }
+
+    .alumno-listado-title {
+        font-size: 1.6rem;
+        padding-left: 0;
+    }
+
+    .alumno-listado-title::after {
+        left: 50%;
+        width: 200px;
+    }
+
+    .alumno-listado-filters {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .alumno-listado-filter-input,
+    .alumno-listado-filter-select {
+        width: 100%;
+    }
+
+    .alumno-listado-pagination {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .alumno-listado-panel {
+        padding: 1.5rem 1rem;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .alumno-listado-title {
+        font-size: 1.4rem;
+    }
+
+    .alumno-listado-actions {
+        flex-direction: column;
+    }
+
+    .alumno-listado-edit-btn,
+    .alumno-listado-delete-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .alumno-listado-confirm-buttons {
+        flex-direction: column;
+    }
+
+    .alumno-listado-confirm-button,
+    .alumno-listado-cancel-button {
+        width: 100%;
+    }
+
+    .alumno-listado-notification {
+        width: calc(100% - 40px);
+        right: 20px;
+        left: 20px;
+        max-width: none;
+    }
+
+    .alumno-listado-pagination-controls {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
